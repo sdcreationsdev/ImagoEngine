@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name = "viewport" content="width=device-width initial-scale=1.0">
+    <title>ImagoEngine | SD Creations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="./" class = "logo">
+            <img src = "assets/logo.png" alt="SD Creations" width="40" height="40">
+            <span>ImagoEngine</span>
+        </a>
+        <nav>
+            <a href="docs/index.html">Learning</a>
+            <a href="docs/annotated.html">API</a>
+            <a href="https://github.com/sdcreationsdev/ImagoEngine">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>ImagoEngine</h1>
+            <p>A free, open source, 2D Game Engine built in C++, designed around a strict ECS architecture</p>
+            <a href="docs/index.html" class="button">Get Started</a>
+        </section>
+
+        <section class="ecs">
+            <h2>ECS</h2>
+            <div class = "card-grid">
+                <article class="card">
+                    <h2>Entities</h2>
+                    <p>An entity is a bare <code>uint32_t</code>, not an object.</p>
+                </article>
+                <article class="card">
+                    <h2>Components</h2>
+                    <p>Components are plain structs with no logic.</p>
+                </article>
+                <article class="card">
+                    <h2>Systems</h2>
+                    <p>All behavior lives in free functions that run over components.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="DOD">
+            <h2>The Shift to DOD</h2>
+            <div class = "card-grid">
+                <article class="card">
+                    <h2>Data Oriented Design</h2>
+                    <p>
+                        DOD means organizing your program around its data and how that data is processed, laid out the way the hardware reads it the fastest. 
+                        ImagoEngine applies DOD through ECS: your code is built around data stored in components, grouped under IDs called entities, with
+                        systems running logic over them. For example, a player is no longer a class; it is an ID with components bound to it that are updated
+                        by separate systems relevant to the player's logic. 
+                    </p>
+                </article>
+                <article class="card">
+                    <h2>Cache Optimization</h2>
+                    <p>
+                        A CPU waitng on main memory is not doing work, so keeping data in the cache is key to game optimization. ImagoEngine
+                        packs each component type into its own array and systems walk straight through only the components they need, meaning every chunk the CPU loads
+                        is full of data the system is about to use, greatly reducing cache misses. Object-oriented designs scatter objects across memory and each one has 
+                        fields not used by the current task, causing far more cache misses every time a game object is accessed. 
+                </article>
+                <article class="card">
+                    <h2>Simpler Design</h2>
+                    <p>
+                        Inheritance-based game objects need careful upfront planning, or they grow into fragile hierarchies where one change breaks unrelated code. 
+                        In game development, where mechanics are prototyped, playtested, and reworked constantly, that planning rarely holds up. ECS avoids this problem by design:
+                        data lives in components, logic lives in separate systems, and systems communicate through events, so new ideas become new pieces instead of rewrites 
+                        or refactors, and code stays easy to extend and debug. 
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="status">
+        <h2>Status</h2>
+        <ul>
+            <li> Phase 2: Engine and ECS Core - Complete</li>
+            <li> Phase 3: Renderer and Asset System - Next</li>
+            <li> Phase 4: Physics and Collission Engine - Later</li>
+        </ul>
+        <p>There is no renderer yet, so the game window is currently empty.</p>
+        </section>
+    </main>
+
+</body>
+</html>
