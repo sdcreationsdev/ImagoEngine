@@ -1,10 +1,10 @@
 /* ===== 1. Variables: change colors and sizes in one place ===== */
 :root {
-  --color-bg: #0f1117;          /* page background */
-  --color-surface: #1a1d27;     /* cards, header */
+  --color-bg: #000000;          /* page background */
+  --color-surface: #2a2b30;     /* cards, header */
   --color-text: #e6e8ef;        /* main text */
   --color-muted: #9aa0b0;       /* secondary text */
-  --color-accent: #6c8cff;      /* links, button */
+  --color-accent: #4567df;      /* links, button */
   --color-accent-hover: #8ba4ff;
   --color-border: #2a2e3b;
 
