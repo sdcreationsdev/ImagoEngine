@@ -4,8 +4,7 @@ Build a small program with a player you can move around and a key that reports w
 
 ---
 
-This file includes how to configure a game, define a scene, and create an entity in the current code-only version of ImagoEngine. Before you start see the ImagoEngine build and links in your project (see the main README). 
-
+This file includes how to configure a game, define a scene, and create an entity in the current code-only version of ImagoEngine.
 NOTE: ImagoEngine cannot draw anything yet, rendering is the next step, for now the game window stays empty, so this example prints the player’s position to the console instead. 
 
 ---
